@@ -8,7 +8,7 @@ O actual líder da Horda é um humano.
 
 A Horda encontra-se numa longa batalha com o [[Império de Cássia]] e as forças restantes de [[Taranos]]. 
 
-## Religiões 
+## Religiões da Horda
 
 Horda segue [[Gruumsh]].
 
