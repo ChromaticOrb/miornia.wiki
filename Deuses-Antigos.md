@@ -18,7 +18,7 @@
 
 [[Tempus]] é o deus da batalha, da coragem e da força. Protector dos guerreiros e dos destemidos. É o deus do exército de [[Taranos]] e também da [[Horda]]. Os seus clérigos usam as dádivas de Tempus para proteger e curar apenas guerreiros ou gente disposta a combater.
 
-## [[Ioun]]
+## Ioun
 [[Lawful Neutral]], [[Conhecimento|Knowledge domain]], [[Luz|Light domain]], [[maio|Mês de Ioun]]
 
 Ioun é a deusa do Tempo e do Conhecimento. Deusa da paciência e disciplina. Protectora de estudantes, professores e dragões. Todos os dragões, mesmo caóticos e maléficos, respeitam a deusa a quem atribuem a dádiva da sua imortalidade e intelectualidade, que consideram superior a qualquer uma das outras espécies de Miórnia. Irmã da Raven Queen. 
