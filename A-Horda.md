@@ -10,5 +10,5 @@ A Horda encontra-se numa longa batalha com o [[Império de Cássia]] e as força
 
 ## Religiões da Horda
 
-Horda segue [[Gruumsh]].
+A Horda segue [[Gruumsh]].
 
