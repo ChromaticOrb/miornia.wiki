@@ -1,3 +1,4 @@
+# Lendas de Miornia
 *Wiki de suporte à campanha*
 
 Bem vindos à [[Torre do Tombo]]. Aqui está disponível para consulta toda a informação recolhida pelos [[Sábios da Torre]] ao longo dos tempos. 
