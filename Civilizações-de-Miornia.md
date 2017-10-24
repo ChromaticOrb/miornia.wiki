@@ -2,7 +2,7 @@
 
 [[Taranos]]
 
-[[Império de Cássia|Cássia]]
+[[Império de Cássia]]
 
 [[Vale do Ardana]]
 
