@@ -1,0 +1,3 @@
+*Linguaguem: Lígua do Vale*
+
+O Vale, cercado por cadeias montanhosas geladas, situa-se em volta do lago [[Ardana]]. As tribos do vale são nómadas, caçadores e pescadores do lago que sobrevivem como podem nas difíceis condições do Vale. A única coisa que as tribos têm em comum é a linguagem do Vale, apesar de com sotaques muito distintos. Num local recondido do vale ergue-se um mosteiro onde monges misteriosos vivem em isolamento. O lago Ardana corre em direcção a sul como rio e faz fronteira entre o [[Império de Cássia]] e [[Tarano]]s. Alguns corajosos mercadores de [[Docas]] arriscam-se a subir o rio para negociar com as tribos, correndo o risco de serem afundados pelas pedras atiradas por gigantes das montanhas. 
