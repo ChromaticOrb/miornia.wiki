@@ -6,6 +6,10 @@
 
 [[Vale do Ardana]]
 
+[[Galireth]]
+
+[[Meldireth]]
+
 [[A Horda|Horda]]
 
 ## Desaparecidas
