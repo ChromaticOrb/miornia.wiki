@@ -1,4 +1,4 @@
-**Mask** é uma personagem discreta e misteriosa.
+**Mask** é um personagem discreto e misterioso.
 
 ## Aparência 
 
