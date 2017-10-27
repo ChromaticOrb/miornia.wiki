@@ -4,12 +4,12 @@
 
 ## História
 
-> Desde menina que sei a minha história, contada nas noites frias pelo Bardo da Aldeia: Depois de repelirem o ataque da orda de Orcs, que em tempos idos atacou o Vale, os habitantes adotaram uma pequena Elf que, no calor dos confrontos, conseguiu aproveitar a confusão da retirada dos Orcs para escapar aos seus captores.
+Ainda na sua infância, Deeva foi capturada pelo [[clan de orcs que raptou Deeva]] num ataque da [[Horda]] ao bosque onde viviam os seus pais. Mais tarde *(meses, anos?)* um ataque do clan à [[vila da Deeva no Vale]] foi repelido e, na confusão da fuga, Deeva conseguiu escapar aos seus captores e acabou por ser adotada pelos habitantes da vila.
 
-> E foi aqui que me fiz  um ranger, cresci na tundra, a minha aldeia está situada a norte de Taranos, no Vale, junto ao Lago Ardana, rodeada de altas montanhas, num ambiente muitíssimo agreste e propício ao desenvolvimento de skils de sobrevivência.
+Educada pelos seus pais adotivos e tirando partido dos seus dons naturais, Deeva aprendeu as artes de sobrevivência na tundra, treinando como ranger. Seguindo o exemplo das tribos do vale, adotou o culto de [[Melora]].
 
-> A tradição é forte no povo que chamo meu e a cultura que sigo é a dos meus pais adotivos e dos pais deles: como costumo dizer "Por Melora!". Não percebo nada desses santos novos que andam por aí mas... à partida, desconfio. Aliás, desconfiar é preciso se quiseres sobreviver.
+## Companheiros
 
-> E agora está na hora de provar o meu valor e merecer o reconhecimento dos anciãos através de feitos valorosos. E assim,  é chegada a altura de deixar a minha aldeia.
+[[Lobo de Deeva]]
 
 > Ao sair do Vale, em direção ao desconhecido, encontrei um lobito junto ao corpo da mãe, que ainda estava quente, morta por capricho por um bando de Orcs. Malditos! Resgatei-o, alimentei-o e desde então não o largo nunca, nem ele a mim... somos inseparáveis, não é mais que uma cria, mas algo nos une, cada vez mais e mais... morte para aqueles capazes de tamanha vilania!
