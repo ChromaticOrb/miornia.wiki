@@ -1,4 +1,4 @@
-A **Enciclopédia de Wiki**, também conhecida como **o Tomo de Wiki**, o **Livro de Wiki**, ou simplesmente **a Wiki** é a obra prima da sábia [[Wiki]] que dedicou toda a sua longa vida a compilar conhecimento sobre o mundo de Miornia.
+A **Enciclopédia de Wiki**, também conhecida como **o Tomo de Wiki**, o **Livro de Wiki**, ou simplesmente **a Wiki** é a obra prima da sábia [[Wiki Walessanger]] que dedicou toda a sua longa vida a compilar conhecimento sobre o mundo de Miornia.
 
 Wiki mandou construir a [[Torre do Tomo]] onde se instalou no final da sua vida para compilar o produto da sua investigação, utilizado os seus seguidores, os [[Servidores de Wiki]] para fazer o trabalho de campo. Com o tempo a Torre começou a ser pequena para tanta informação e o Tomo, com várias centenas de volumes, cada vez mais difícil de consultar.
 
