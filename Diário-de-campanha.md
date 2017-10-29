@@ -1,5 +1,5 @@
 ## uns dias antes de Avandra 14.
-[[Morgana]] e [[Grem]] são contratados por um académico de [[Cássia]] para explorar umas ruínas de gnomos e ficam a saber que está a ser planeado um assalto a uma caravana.
+[[Morgana]] e [[Grem]] são contratados por um académico do [[Império de Cássia]] para explorar umas ruínas de gnomos e ficam a saber que está a ser planeado um assalto a uma caravana.
 
 ## Avandra, 13
 [[Deeva]] e [[Mask]] chegam a [[Entreposto]].
