@@ -4,6 +4,6 @@
 Estalagem [[O Dragão Cansado]]
 
 ## Personalidades
-[[Bartol]] Dwarf, dono da estalagem O Dragão Cansado
-[[Malmequer]] half-orc, guarda-costas d'O Dragão Cansado
-[[Prisco]] dono da loja de provisões
+. [[Bartol]] Dwarf, dono da estalagem O Dragão Cansado
+. [[Malmequer]] half-orc, guarda-costas d'O Dragão Cansado
+. [[Prisco]] dono da loja de provisões
