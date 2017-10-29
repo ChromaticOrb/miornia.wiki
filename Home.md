@@ -1,6 +1,6 @@
 ## Saudações
 
-Acabaste de abrir a [[Enciclopédia de Wiki]] que te disponibiliza toda a informação sobre Miornia, compilada pelos [[Servidores|Servidores da Wiki]] ao longo dos tempos. 
+Acabaste de abrir a [[Enciclopédia de Wiki]] que te disponibiliza toda a informação sobre Miornia, compilada pela sábia  [[Wiki]] e seus [[Servidores|Servidores de Wiki]] ao longo dos tempos. 
 
 Aqui na Wiki podes encontrar informação sobre os mais diversos  tópicos, desde os mais eruditos, como [[geografia|Geografia de Miornia]], [[história|História de Miornia]], [[civilizações|Civilizações de Miornia]] e [[religião|Religiões de Miornia]], até aos mais mundanos como [[personalidades]], [[acontecimentos recentes|diário-de-campanha]] e até mesmo [[rumores]].
 
