@@ -1,0 +1,1 @@
+**Wiki** foi uma sábia que dedicou a sua vida a reunir informação sobre Miornia, que armazenou no [[Tomo de Wiki|Enciclopédia de Wiki]] 
