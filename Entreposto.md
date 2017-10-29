@@ -1,4 +1,4 @@
-**Entreposto** é uma pequena cidade situada a meio caminho entre [[Docas]]], na margem do [[Ardana]], e [[Bastião]], a nova capital de Taranos.
+**Entreposto** é uma pequena cidade situada a meio caminho entre [[Docas]], na margem do [[Ardana]], e [[Bastião]], a nova capital de Taranos.
 
 ## Pontos de interesse
 Estalagem [[O Dragão Cansado]]
