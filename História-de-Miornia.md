@@ -9,7 +9,7 @@ A [[Horda]] toma [[Peloria]] e chassina a família real
 ## -17
 
 ###
-O [[Conselho dos Nobres]], refugiado em [[Bastião]], decide pedir ajuda à imperatriz de [[Cassia]] numa tentiva desesperada de quebrar o cerco da Horda à cidade. A imperatriz responde imediatamente com o envio de várias legiões do exército.
+O [[Conselho dos Nobres]], refugiado em [[Bastião]], decide pedir ajuda à imperatriz de [[Cassia|Império de Cássia]] numa tentiva desesperada de quebrar o cerco da Horda à cidade. A imperatriz responde imediatamente com o envio de várias legiões do exército.
 
 ###
 As forças de Cássia chegam a Bastião e quebram o cerco.
