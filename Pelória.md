@@ -1,0 +1,1 @@
+Antiga capital de [[Taranos]], atualmente ocupada pela [[Horda]].
