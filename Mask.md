@@ -5,6 +5,7 @@
 Em público usa sempre uma capa com capuz e uma mascara que lhe oculta o rosto.
 
 ## História 
+Nasceu em [[Pelória]] no ano 3009, a 23 de Pelor.
 
 Homem de poucas palavras, evita sempre falar de si e pouco se sabe sobre o seu passado. Apenas se sabe que veio recentemente do [[Vale do Ardana]], numa caravana guiada pela ranger [[Deeva]].
 
