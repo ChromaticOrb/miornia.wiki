@@ -1,3 +1,5 @@
+Na Mitologia de Miornia, a interferência dos deuses nos assuntos mundanos faz-se de forma cíclica, com cada um dos deuses a tomar as rédeas com a chegada da [[Lua Nova]]. Por isso cada um dos meses do [[calendário]] toma o nome do deus que está no comando.
+
 ## Melora
 [[True Neutral]], [[Vida|Life domain]], [[Natureza|Nature domain]], [[janeiro|[Mês de Melora]]
 
