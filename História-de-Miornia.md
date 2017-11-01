@@ -1,5 +1,5 @@
 ## 3009
-### Pelor
+### Moradin
 23 Nascimento de [[Mask]]
 
 ## 3013
@@ -26,4 +26,6 @@ Representantes do Conselho dos Nobres de Taranos viajam para Cássia para negoci
 Assinatura do [[Tratado de xxxxxx]] que dá liberdade de movimento às tropas de Cássia em Taranos.
 
 ## 3033 (ano atual)
+### Bane
+5, Tropas do Império de Cássia atacam a citadela de Refúgio.
 ### Avandra (mês atual)
