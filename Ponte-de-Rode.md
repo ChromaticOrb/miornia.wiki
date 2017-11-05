@@ -2,10 +2,13 @@ Aldeia a sul de [[Entreposto]], na estrada para [[Docas]]. Há dois meses que n�
 
 ## Locais de Interesse
 
-Unicórnio Prateado - Estalagem com bom aspeto.
-O Bem Disposto - Taberna
-Templo de S. Miguel
-Templo de S. Maria
+**Unicórnio Prateado** - Estalagem com bom aspeto.
+
+**O Bem Disposto** - Taberna
+
+**Templo de S. Miguel**
+
+**Templo de S. Maria**
 
 ## Personalidades
 
@@ -20,3 +23,8 @@ Templo de S. Maria
 **Tália** - Defensora de ponte de Rode. Casada com Davide.
 
 **Davide** - Clérigo de S. Miguel.
+
+## Rumores
+
+**Historia das bruxas** - Há mais de 20 anos, antes da invasão da [[Horda]] haviam duas bruxas em Ponte de Rode.
+
