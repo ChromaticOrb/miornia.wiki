@@ -39,7 +39,7 @@ Deeva aproveita para mostrar a Caligil o pregaminho que recuperaram dos Gnolls. 
 
 Durante o jantar há um longo debate sobre o que fazer a seguir. Mask e Hoth defendem que o grupo deve voltar a Entreposto para revistar o esconderijo dos Texugos antes de tomar outras ações. Os Deeva, Grem e Flying Dwarf preferem ajudar Ponte de Rode com os seus problemas. A maioria vence.
 
-Ainda na estalagem, o grupo conhece a cartógrafa [[Mila]], da [[Liga dos Intrépidos Exploradores]], que lhes vende um [[Mapa de Taranos]] e outro [[Mapa das Minas de Ponte de Rode]].
+Ainda na estalagem, o grupo conhece a cartógrafa [[Mila]], da [[Liga dos Intrépidos Exploradores]], que lhes vende um [[Mapa de Taranos]] e outro [[Mapa da Floresta de Rode]].
 
 Depois de jantar, enquanto Mask fica na estalagem, Deeva e Flying Dwarf vão visitar a taberna [[O Bem Disposto]] onde ainda conseguem encontrar XXXXX suficientemente sóbrio para lhes conta a lenda das [[Bruxas de Ponte de Rode]]. 
 
