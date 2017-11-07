@@ -10,7 +10,7 @@ Primeira incursão da [[Horda]] em [[Taranos]]
 Com a horda às portas da capital de Taranos, os velhos e as crianças são evacuados para [[Refúgio]] no [[Vale do Ardana]]
 
 ### Vecna
-A Horda toma [[Pelória]] e chassina a família real.
+A Horda toma [[Pelória]] e chacina a família real.
 
 ## 3016
 ### Bane
@@ -27,5 +27,5 @@ Assinatura do [[Tratado de xxxxxx]] que dá liberdade de movimento às tropas de
 
 ## 3033 (ano atual)
 ### Bane
-5, Tropas do Império de Cássia atacam a citadela de Refúgio.
+5, Tropas do Império de Cássia ocupam a citadela de Refúgio.
 ### Avandra (mês atual)
