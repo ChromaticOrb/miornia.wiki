@@ -5,9 +5,11 @@ Perto de mil anos atrás, um grupo de monges hermitas fundou um mosteiro nas mon
 
 Apesar de situado num local remoto, a importância do vinho produzido no mosteiro acabou por atrair visitas regulares da nobreza de Taranos, que organizava excursões para visitar o local de cultivo. Com o tempo, a familia real e alguns dos nobres mais chegados, mandaram construir palacetes, numa das encostas mais soalheiras, que usavam para passar temporadas nas montanhas.
 
-No ano 3015, com a [[Horda]] a aproximar-se de [[Pelória]], os nobres de Taranos enviaram as crianças para Refúgio, juntamente com os mais idosos e alguns criados. Depois da queda da capital, Refúgio passou a ser morada permanente do que resta da nobreza de Taranos mais chegada à antiga família real que escaparam ao massacre de Pelória.
+No ano 3015, com a [[Horda]] a aproximar-se de [[Pelória]], os nobres de Taranos enviaram as crianças para Refúgio, juntamente com os mais idosos e alguns criados. Depois da queda da capital, Refúgio passou a ser morada permanente do que resta da nobreza de Taranos mais chegada à antiga família real. 
 
-Mais recentemente, no ano de 3033, no [[Mês de Bane]], Refúgio foi atacado por tropas do [[Império de Cássia]] na sequência de rumores que ali estava a ser planeado uma revolta que pretendia colocar os herdeiros da família real novamente no poder, devolvendo a independência a Taranos.
+Recentemente, começaram a espalhar-se rumores que o mais jovem dos príncipes não terá afinal morrido na queda de Pelória e que cresceu no anonimato, entre os restantes orfãos de Refúgio. Este rumores deram origem a alguns focos de nacionalismos e conflitos com as autoridades do Império.
+
+No ano de 3033, no [[Mês de Bane]], as tropas do [[Império de Cássia]] deslocaram um batalhão para Refúgio, de forma a neutralizar os rumores crescente de que ali estava a ser planeado uma revolta que pretendia colocar o herdeiro da família real novamente no poder e devolver a independência a Taranos. 
 
 ## Locais de interesse 
  
