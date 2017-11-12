@@ -2,6 +2,7 @@ Relatório de ocorrências:
 Autor: Hoth Bonecraker
 
 14.º dia de Avandra (14/10/2017)
+
 Local de ocorrência 1 - Estalagem "O Dragão Cansado".
 
 Gerido por Estalajadeiro Bartol, indivíduo da raça Dwarf, com uma guarda-costas de raça half-orc, de nome Malmequer.
@@ -10,11 +11,15 @@ Gerido por Estalajadeiro Bartol, indivíduo da raça Dwarf, com uma guarda-costa
 
 Encontro com um grupo de sujeitos que poderão ser potenciais bons aliados para a causa:
 
-    primeiro, reencontro com o valoroso camarada de armas do exército de Taranos, Grem, humano e warrior competente. Une-nos o desprezo pelo domínio do Império de Cássia e da Horda de Orcs. Parece muito mais calmo e ponderado, não respondeu a uma provocação no bar e com um estilo de combate mais cauteloso, recuou no último combate (?! estranho?!). Excelentes perspetivas.
-    segundo, acompanha-o uma mágica, halfling, de nome Morgana. Mostrou feitiços eficientes no combate. Uma incógnita na personalidade, parece muito interessada em valores materiais, ponto negativo. Mas bem ligada a Grem, ponto positivo.
-    terceiro, Deeva, uma ranger, de raça elf. Arqueira muito letal, eliminou vários inimigos em combate físico. Concerteza, o deus Tempus ficou bem impressionado. Adepta dos verdadeiros Deuses da nossa tradição. Nutre um ódio profundo à Horda. Pontos muito positivos.
-    quarto, Mask, rogue, humano. Papel útil na recolha de informação, nos combates especialmente como scout, o seu estilo dissimulado não me entusiasma, mas colabora de forma positiva para os objetivos. Ligado a Deeva. Personalidade obscura. Em conversa, revelou também desprezar o domínio de Cássia. Ponto positivo.
-    quinto, indivíduo auto-intitulado The Flying Dwarf, um bardo, de raça halfling. Personalidade muito estranha. Imprevisível, irreverente e provocador. Parece totalmente incapaz para a vida de um exército regular. Mas, surpreendentemente, as suas ações caóticas acabaram por favorecer positivamente os objetivos. Colaborou, à sua maneira, nos combates, o que é positivo. Bem integrado e algo controlado pode ser um ponto ainda mais positivo.
+primeiro, reencontro com o valoroso camarada de armas do exército de Taranos, Grem, humano e warrior competente. Une-nos o desprezo pelo domínio do Império de Cássia e da Horda de Orcs. Parece muito mais calmo e ponderado, não respondeu a uma provocação no bar e com um estilo de combate mais cauteloso, recuou no último combate (?! estranho?!). Excelentes perspetivas.
+
+segundo, acompanha-o uma mágica, halfling, de nome Morgana. Mostrou feitiços eficientes no combate. Uma incógnita na personalidade, parece muito interessada em valores materiais, ponto negativo. Mas bem ligada a Grem, ponto positivo.
+
+terceiro, Deeva, uma ranger, de raça elf. Arqueira muito letal, eliminou vários inimigos em combate físico. Concerteza, o deus Tempus ficou bem impressionado. Adepta dos verdadeiros Deuses da nossa tradição. Nutre um ódio profundo à Horda. Pontos muito positivos.
+
+quarto, Mask, rogue, humano. Papel útil na recolha de informação, nos combates especialmente como scout, o seu estilo dissimulado não me entusiasma, mas colabora de forma positiva para os objetivos. Ligado a Deeva. Personalidade obscura. Em conversa, revelou também desprezar o domínio de Cássia. Ponto positivo.
+
+quinto, indivíduo auto-intitulado The Flying Dwarf, um bardo, de raça halfling. Personalidade muito estranha. Imprevisível, irreverente e provocador. Parece totalmente incapaz para a vida de um exército regular. Mas, surpreendentemente, as suas ações caóticas acabaram por favorecer positivamente os objetivos. Colaborou, à sua maneira, nos combates, o que é positivo. Bem integrado e algo controlado pode ser um ponto ainda mais positivo.
 
 Grem e Morgana revelaram uma tarefa interessante. Impedir um ataque a uma Caravana.
 Local de ocorrência 2 - Loja de Provisões de Entreposto.
