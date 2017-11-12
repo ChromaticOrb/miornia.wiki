@@ -26,7 +26,7 @@ Quando estão já perto de Ponte de Rode, Deeva deteta um bloqueio na estrada e 
 Ao chegar a Ponte de Rode, são recebidos com notícias de vários problemas na vila.
 
 * O lenhador [[Guilérmio]] afirma ter sido atacado por um [[Troll]]
-* Há um [[Ogrec]]? chamado [[Grogue]] a pedir portagem na ponte.
+* Há um [[Ogrillon]] chamado [[Grogue]] a pedir portagem na ponte.
 * Anda uma [[Ettin]] chamada [[Grona]] a rondar a margem sul do rio durante a noite.
 * A mina de ferro, principal fonte de recursos da vila, foi tomada por montros na semana passada.
 * Desde há dois meses que ninguém chega à vila pela estrada de Entreposto.
