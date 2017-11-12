@@ -41,6 +41,6 @@ Durante o jantar há um longo debate sobre o que fazer a seguir. Mask e Hoth def
 
 Ainda na estalagem, o grupo conhece a cartógrafa [[Mila]], da [[Liga dos Intrépidos Exploradores]], que lhes vende um [[Mapa de Taranos]] e outro [[Mapa da Floresta de Rode]].
 
-Depois de jantar, enquanto Mask fica na estalagem, Deeva e Flying Dwarf vão visitar a taberna [[O Bem Disposto]] onde ainda conseguem encontrar XXXXX suficientemente sóbrio para lhes conta a lenda das [[Bruxas de Ponte de Rode]]. 
+Depois de jantar, enquanto Mask fica na estalagem, Deeva e Flying Dwarf vão visitar a taberna [[O Bem Disposto]] onde ainda conseguem encontrar [[Joro]] suficientemente sóbrio para lhes conta a lenda das [[Bruxas de Ponte de Rode]]. 
 
-Por seu lado, Hoth e Grem vão ao [[Templo de S. Maria|Templo de S. Maria em Ponte de Rode]] onde encontram a sacerdotiza YYYY que acaba por criticar Hoth por este se mostrar hesitante em ajudar a vila.
+Por seu lado, Hoth e Grem vão ao [[Templo de S. Maria|Templo de S. Maria em Ponte de Rode]] onde encontram a sacerdotiza [[Andriana]] que acaba por criticar Hoth por este se mostrar hesitante em ajudar a vila.
