@@ -1,30 +1,32 @@
-Aldeia a sul de [[Entreposto]], na estrada para [[Docas]]. Há dois meses que não chegavam notícias da aldeia.
+Aldeia a sul de [[Entreposto]], na estrada para [[Docas]], na margem Este do [[rio Rode]]. Há dois meses que não chegavam notícias da aldeia.
 
 ## Locais de Interesse
 
-**Unicórnio Prateado** - Estalagem com bom aspeto.
+[[Unicórnio Prateado]] - Estalagem com bom aspeto.
 
-**O Bem Disposto** - Taberna
+[[O Bem Disposto]] - Taberna
 
-**Templo de S. Miguel**
+[[Templo de São Miguel|Templo de São Miguel em Ponte de Rode]]
 
-**Templo de S. Maria**
+[[Templo de Santa Maria|Templo de Santa Maria em Ponte de Rode]]
 
 ## Personalidades
 
-**Brayan** - cabelo cinzento, grande cicatriz, magro. Quer que o ajudemos a matar a Ettin Groge.
+[[Brayan]] - cabelo cinzento, grande cicatriz, magro. Quer que o ajudemos a matar a Ettin Groge.
 
-**Guilérmio** - Lenhador. Cego de um olho. Diz que foi atacado por um troll.
+[[Guilérmio]] - Lenhador. Cego de um olho. Diz que foi atacado por um troll.
 
-**Caligil** - Elfo de Galireth.
+[[Caligil]] - Elfo de Galireth.
 
-**Mila** - Liga dos Intrépidos Exploradores.
+[[Mila]] - Liga dos Intrépidos Exploradores.
 
-**Tália** - Defensora de ponte de Rode. Casada com Davide.
+[[Tália]] - Defensora de ponte de Rode. Casada com Davide.
 
-**Davide** - Clérigo de S. Miguel.
+[[Davide]] - Sacerdote de [[São Miguel]].
+
+[[Andriana]] - Sacerdotiza de [[Santa Maria]]
 
 ## Rumores
 
-**Historia das bruxas** - Há mais de 20 anos, antes da invasão da [[Horda]] haviam duas bruxas em Ponte de Rode.
+[[Historia das bruxas|Bruxas de Ponte de Rode]] - Há mais de 20 anos, antes da invasão da [[Horda]] haviam duas bruxas em Ponte de Rode.
 
