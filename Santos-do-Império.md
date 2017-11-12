@@ -1,6 +1,6 @@
 ## Fracasso dos deuses antigos
 
-Na mitologia dos povos de Miornia, os [[Deuses Antigos]] representam tudo o que existe. Crê-se que são tão antigos como Miórnia em si. Eles são uma parte do mundo e das suas regras dada forma, corpo e poder. [[Tempus]] não é só o deus da Guerra, ele é a guerra em si; [[Melorna]] é a natureza livre e selvagem. [[Pelor]] olha sobre a civilização a partir do seu trono luminoso nos céus.
+Na mitologia dos povos de Miornia, os [[Deuses Antigos]] representam tudo o que existe. Crê-se que são tão antigos como Miórnia em si. Eles são uma parte do mundo e das suas regras dada forma, corpo e poder. [[Tempus]] não é só o deus da Guerra, ele é a guerra em si; [[Melona]] é a natureza livre e selvagem. [[Pelor]] olha sobre a civilização a partir do seu trono luminoso nos céus.
 
 Os Santos nasceram no dia em que os Deuses Antigos fracassaram - ou assim o dizem aqueles que os seguem.
 
