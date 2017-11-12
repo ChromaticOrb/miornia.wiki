@@ -63,5 +63,5 @@ Serenata, provável líder do grupo de criminosos Texugos, capturado.
 
 Próximos objetivos de curto-prazo:
 
-    Entregar criminosos capturados a Entidades de justiça oficiais em Entreposto;
-    Proteger a Caravana, caso o ataque ainda aconteça.
+Entregar criminosos capturados a Entidades de justiça oficiais em Entreposto;
+Proteger a Caravana, caso o ataque ainda aconteça.
