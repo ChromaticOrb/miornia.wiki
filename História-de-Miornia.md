@@ -21,14 +21,14 @@ Fundação do Império de Cássia.
 
 ## 3009
 ### Moradin
-23 Nascimento de [[Mask]]
+:label: 23 Nascimento de [[Mask]]
 
 ## 3013
 Primeira incursão da [[Horda]] em [[Taranos]]
 
 ## 3015
 ### Avandra
-Com a horda às portas da capital de Taranos, os velhos e as crianças são evacuados para [[Refúgio]] no [[Vale do Ardana]]
+:label: Com a horda às portas da capital de Taranos, os velhos e as crianças são evacuados para [[Refúgio]] no [[Vale do Ardana]]
 
 ### Vecna
 A Horda toma [[Pelória]] e chacina a família real.
@@ -50,3 +50,4 @@ Assinatura do [[Tratado de xxxxxx]] que dá liberdade de movimento às tropas de
 ### Bane
 5, Tropas do Império de Cássia ocupam a citadela de Refúgio.
 ### Avandra (mês atual)
+:label: 14, O [[Grupo de Heróis]] encontra-se pela primeira vez em [[Entreposto]]
