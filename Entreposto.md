@@ -2,6 +2,7 @@
 
 ## Pontos de interesse
 Estalagem [[O Dragão Cansado]]
+
 Loja de Provisões
 
 ## Personalidades
