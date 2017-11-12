@@ -1,10 +1,10 @@
-Aldeia a sul de [[Entreposto]], na estrada para [[Docas]], na margem Este do [[rio Rode]]. Há dois meses que não chegavam notícias da aldeia.
+Aldeia a sul de [[Entreposto]], na estrada para [[Docas]], na margem Este do [[rio Rode]]. Há dois meses que não chegavam notícias da aldeia a Entreposto.
 
 ## Locais de Interesse
 
 [[Unicórnio Prateado]] - Estalagem com bom aspeto.
 
-[[O Bem Disposto]] - Taberna
+[[O Bem Disposto]] - Taberna com mau aspeto.
 
 [[Templo de São Miguel|Templo de São Miguel em Ponte de Rode]]
 
@@ -12,7 +12,7 @@ Aldeia a sul de [[Entreposto]], na estrada para [[Docas]], na margem Este do [[r
 
 ## Personalidades
 
-[[Brayan]] - cabelo cinzento, grande cicatriz, magro. Quer que o ajudemos a matar a Ettin Groge.
+[[Brayan]] - cabelo cinzento, grande cicatriz, magro. Quer que o ajudemos a matar a Ettin Grona.
 
 [[Guilérmio]] - Lenhador. Cego de um olho. Diz que foi atacado por um troll.
 
