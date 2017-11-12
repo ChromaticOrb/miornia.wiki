@@ -1,3 +1,21 @@
+## -2000 (?)
+O deus Pelor ensina os nómadas planície a trabalhar a terra. 
+
+## -1700 (?)
+A maioria dos nómadas da planície assentam em pequenas comunidades agrícolas.
+
+## -1500 (?)
+Surgem as primeras vilas. Estabelecimento das primeiras rotas comerciais.
+
+## -1000 (?)
+Fundação da cidade de Pelória.
+
+## 1
+Fundação do reino de Taranos, com capital em Pelória.
+
+## 2000 (?)
+Aparecimento dos primeiros Santos Milagreiros em Cássia.
+
 ## 3009
 ### Moradin
 23 Nascimento de [[Mask]]
