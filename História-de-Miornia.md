@@ -16,6 +16,9 @@ Fundação do reino de Taranos, com capital em Pelória.
 ## 2000 (?)
 Aparecimento dos primeiros Santos Milagreiros em Cássia.
 
+## 2500 (?)
+Fundação do Império de Cássia.
+
 ## 3009
 ### Moradin
 23 Nascimento de [[Mask]]
