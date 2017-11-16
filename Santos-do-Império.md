@@ -38,29 +38,110 @@ Divindade	Alinhamento	Domínios	Doutrinas	Símbolo
 
 ### Santa Maria
 [[Neutral Good]], [[Vida|Life Domain]]
+
 [[Santa Maria]] é a patrona do amor, protecção, mães, filhos e paz. É representada pela imagem de uma mãe com um bebé ao colo.
 
 ### São Miguel Arcanjo
 Lawful Good, Light
+
 Protecção contra o mal, guardas. Representado por um anjo a derrotar um demonio
 
-S. Tiago	Lawful Neutral	War	Guerra, soldados, lealdade	Uma espada virada para baixo em forma de cruz
-S. Jorge	Neutral Good	War	Guerra, destruição de monstros	Um cavaleiro a matar um dragao, uma cruz vermelha
-Sta. Joana D’Arc	Lawful Neutral	War	Guerra, defesa, mulheres guerreiras	Flor de Liz
-S. Martinho	Lawful Good	War	Cavalaria, honra, defesa dos mais fracos	Um cavaleiro de capa
-Sta. Clara	Neutral Good	Knowledge	Magia, visão	Um olho
-S. Catarina	Neutral Good	Knowledge	Sabedoria, sábios, estudantes	Um livro
-S. António	Neutral Good	Knowledge	Conhecimento, professores, crianças, casamento	Um sacerdote com uma criança ao colo
-S. Pedro	Lawful Good	Tempest	Tempo, lei, juízes	Cruz negra invertida
-S. Bárbara	Lawfyl Good	Tempest	Tempestades, protecção, mineiros	Um escudo a bloquear um relâmpago
-S. Valentim	Neutral Good	Life	Amor (recíproco)	Um coração
-Maria Madalena	Chaotic Good	Life	Amor (proibido), sensualidade	-
-S. Francisco	Neutral Good	Nature	Humildade, pobreza, natureza, animais,	Um capote e uma corda a fazer de cinto
-S. Francisco Xavier	Chaotic Good	Knowledge	Exploradores, Aventureiros, Marinheiros	Globo terrestre
-S. Rita	Lawful Good	Life	Esperança, Perdão, Causas impossíveis, milagres	Uma marca na testa
-S. Vicente	Lawful Good	Death	Sacrifício, Dedicação	Corvos
-S. João	Neutral Good	Light	Baptismo, dedicação, pastores	Cordeiro, Pele de cordeiro, Cajado de madeira
-S. Cristóvão	Chaotic Good	Life	Força, Viajantes, Marinheiros	
-Judas	Chaotic Evil	Trickery	Ganância, Ambição, dinheiro	30 moedas de prata
-Lilith	Chaotic Neutral	Trickery	Liberdade, igualdade, párias	
-Diabo	Chaotic Evil	Trickery, Death	Mal, Egoísmo, Sofrimento, Terror, Tentação, corrupção	
+### São Tiago
+Lawful Neutral,War	
+
+Guerra, soldados, lealdade	Uma espada virada para baixo em forma de cruz
+
+### S. Jorge
+Neutral Good, War
+
+Guerra, destruição de monstros	Um cavaleiro a matar um dragao, uma cruz vermelha
+
+### Sta. Joana D’Arc
+Lawful Neutral, War
+
+Guerra, defesa, mulheres guerreiras	Flor de Liz
+
+### S. Martinho
+Lawful Good, War
+
+Cavalaria, honra, defesa dos mais fracos	Um cavaleiro de capa
+
+### Sta. Clara
+Neutral Good, Knowledge
+
+Magia, visão	Um olho
+
+### S. Catarina
+Neutral Good, Knowledge
+
+Sabedoria, sábios, estudantes	Um livro
+
+### S. António
+Neutral Good, Knowledge
+
+Conhecimento, professores, crianças, casamento	Um sacerdote com uma criança ao colo
+
+### S. Pedro
+Lawful Good, Tempest
+
+Tempo, lei, juízes	Cruz negra invertida
+
+### S. Bárbara
+Lawful Good, Tempest
+
+Tempestades, protecção, mineiros	Um escudo a bloquear um relâmpago
+
+### S. Valentim
+Neutral Good, Life
+
+Amor (recíproco)	Um coração
+
+### Maria Madalena
+Chaotic Good, Life
+
+Amor (proibido), sensualidade	-
+
+### S. Francisco
+Neutral Good, Nature
+
+Humildade, pobreza, natureza, animais,	Um capote e uma corda a fazer de cinto
+
+### S. Francisco Xavier
+Chaotic Good, Knowledge
+
+Exploradores, Aventureiros, Marinheiros	Globo terrestre
+
+### S. Rita
+Lawful Good, Life
+
+Esperança, Perdão, Causas impossíveis, milagres	Uma marca na testa
+
+### S. Vicente
+Lawful Good, Death
+
+Sacrifício, Dedicação	Corvos
+
+### S. João
+Neutral Good,Light
+
+Baptismo, dedicação, pastores	Cordeiro, Pele de cordeiro, Cajado de madeira
+
+### S. Cristóvão
+Chaotic Good, Life
+
+Força, Viajantes, Marinheiros	
+
+### Judas
+Chaotic Evil, Trickery
+
+Ganância, Ambição, dinheiro	30 moedas de prata
+
+### Lilith
+Chaotic Neutral, Trickery
+
+Liberdade, igualdade, párias	
+
+### Diabo
+Chaotic Evil, Trickery, Death
+
+Mal, Egoísmo, Sofrimento, Terror, Tentação, corrupção
