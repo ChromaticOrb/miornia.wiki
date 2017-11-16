@@ -42,27 +42,27 @@ Divindade	Alinhamento	Domínios	Doutrinas	Símbolo
 [[Santa Maria]] é a patrona do amor, protecção, mães, filhos e paz. É representada pela imagem de uma mãe com um bebé ao colo.
 
 ### São Miguel Arcanjo
-Lawful Good, Light
+[[Lawful Good]], Light
 
 Protecção contra o mal, guardas. Representado por um anjo a derrotar um demonio
 
 ### São Tiago
-Lawful Neutral,War	
+[[Lawful Neutral]], War	
 
 Guerra, soldados, lealdade	Uma espada virada para baixo em forma de cruz
 
 ### S. Jorge
-Neutral Good, War
+[[Neutral Good]], War
 
 Guerra, destruição de monstros	Um cavaleiro a matar um dragao, uma cruz vermelha
 
 ### Sta. Joana D’Arc
-Lawful Neutral, War
+[[Lawful Neutral]], War
 
 Guerra, defesa, mulheres guerreiras	Flor de Liz
 
 ### S. Martinho
-Lawful Good, War
+[[Lawful Good]], War
 
 Cavalaria, honra, defesa dos mais fracos	Um cavaleiro de capa
 
