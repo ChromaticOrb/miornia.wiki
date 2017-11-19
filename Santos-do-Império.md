@@ -42,106 +42,106 @@ Divindade	Alinhamento	Domínios	Doutrinas	Símbolo
 [[Santa Maria]] é a patrona do amor, protecção, mães, filhos e paz. É representada pela imagem de uma mãe com um bebé ao colo.
 
 ### São Miguel Arcanjo
-[[Lawful Good]], Light
+[[Lawful Good]], [[Luz|Light Domain]]
 
 Protecção contra o mal, guardas. Representado por um anjo a derrotar um demonio
 
 ### São Tiago
-[[Lawful Neutral]], War	
+[[Lawful Neutral]], [[Guerra|War Domain]]
 
 Guerra, soldados, lealdade	Uma espada virada para baixo em forma de cruz
 
-### S. Jorge
-[[Neutral Good]], War
+### São Jorge
+[[Neutral Good]], [[Guerra|War Domain]]
 
 Guerra, destruição de monstros	Um cavaleiro a matar um dragao, uma cruz vermelha
 
-### Sta. Joana D’Arc
-[[Lawful Neutral]], War
+### Joana D’Arc
+[[Lawful Neutral]], [[Guerra|War Domain]]
 
 Guerra, defesa, mulheres guerreiras	Flor de Liz
 
-### S. Martinho
-[[Lawful Good]], War
+### São Martinho
+[[Lawful Good]], [[Guerra|War Domain]]
 
 Cavalaria, honra, defesa dos mais fracos	Um cavaleiro de capa
 
-### Sta. Clara
-Neutral Good, Knowledge
+### Santa Clara
+[[Neutral Good]], [[Conhecimento|Knowledge Domain]]
 
 Magia, visão	Um olho
 
-### S. Catarina
-Neutral Good, Knowledge
+### Santa Catarina
+[[Neutral Good]], [[Conhecimento|Knowledge Domain]]
 
 Sabedoria, sábios, estudantes	Um livro
 
-### S. António
-Neutral Good, Knowledge
+### Santo António
+[[Neutral Good]], [[Conhecimento|Knowledge Domain]]
 
 Conhecimento, professores, crianças, casamento	Um sacerdote com uma criança ao colo
 
-### S. Pedro
-Lawful Good, Tempest
+### São Pedro
+[[Lawful Good]], [[Tempestade|Tempest Domain]]
 
 Tempo, lei, juízes	Cruz negra invertida
 
-### S. Bárbara
-Lawful Good, Tempest
+### Santa Bárbara
+[[Lawful Good]], [[Tempestade|Tempest Domain]]
 
 Tempestades, protecção, mineiros	Um escudo a bloquear um relâmpago
 
-### S. Valentim
-Neutral Good, Life
+### São Valentim
+[[Neutral Good]], [[Vida|Life Domain]]
 
 Amor (recíproco)	Um coração
 
 ### Maria Madalena
-Chaotic Good, Life
+[[Chaotic Good]], [[Vida|Life Domain]]
 
 Amor (proibido), sensualidade	-
 
-### S. Francisco
-Neutral Good, Nature
+### São Francisco
+[[Neutral Good]], [[Natureza|Nature Domain]]
 
 Humildade, pobreza, natureza, animais,	Um capote e uma corda a fazer de cinto
 
-### S. Francisco Xavier
-Chaotic Good, Knowledge
+### São Francisco Xavier
+[[Chaotic Good]], [[Conhecimento|Knowledge Domain]]
 
 Exploradores, Aventureiros, Marinheiros	Globo terrestre
 
-### S. Rita
-Lawful Good, Life
+### Santa Rita
+[[Lawful Good]], [[Vida|Life Domain]]
 
 Esperança, Perdão, Causas impossíveis, milagres	Uma marca na testa
 
-### S. Vicente
-Lawful Good, Death
+### São Vicente
+[[Lawful Good]], [[Morte|Death Domain]]
 
 Sacrifício, Dedicação	Corvos
 
-### S. João
-Neutral Good,Light
+### São João
+[[Neutral Good]], [[Luz|Light Domain]]
 
 Baptismo, dedicação, pastores	Cordeiro, Pele de cordeiro, Cajado de madeira
 
-### S. Cristóvão
-Chaotic Good, Life
+### São Cristóvão
+[[Chaotic Good]], [[Vida|Life Domain]]
 
 Força, Viajantes, Marinheiros	
 
 ### Judas
-Chaotic Evil, Trickery
+[[Chaotic Evil]], [[Trickery|Trickery Domain]]
 
 Ganância, Ambição, dinheiro	30 moedas de prata
 
 ### Lilith
-Chaotic Neutral, Trickery
+[[Chaotic Neutral]], [[Trickery|Trickery Domain]]
 
 Liberdade, igualdade, párias	
 
 ### Diabo
-Chaotic Evil, Trickery, Death
+[[Chaotic Evil]], [[Trickery|Trickery Domain]], [[Morte|Death Domain]]
 
 Mal, Egoísmo, Sofrimento, Terror, Tentação, corrupção
