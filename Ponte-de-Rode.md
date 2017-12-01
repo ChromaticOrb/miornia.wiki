@@ -12,7 +12,7 @@ Aldeia a sul de [[Entreposto]], na estrada para [[Docas]], na margem Este do [[r
 
 ## Personalidades
 
-[[Brayan]] - cabelo cinzento, grande cicatriz, magro. Quer que o ajudemos a matar a Ettin Grona.
+[[Brayan]] - Magistrado de Ponte de Rode. Cabelo cinzento, grande cicatriz, magro. Quer que o ajudemos a matar a Ettin [[Grona]].
 
 [[Guilérmio]] - Lenhador. Cego de um olho. Diz que foi atacado por um troll.
 
