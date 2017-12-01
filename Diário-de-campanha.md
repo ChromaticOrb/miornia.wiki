@@ -31,7 +31,7 @@ Ao chegar a Ponte de Rode, são recebidos com notícias de vários problemas na 
 * A mina de ferro, principal fonte de recursos da vila, foi tomada por montros na semana passada.
 * Desde há dois meses que ninguém chega à vila pela estrada de Entreposto.
 
-Na estalagem do [[Unicornio Prateado]] Deeva é abordada por um elfo de Galireth que se apresenta como [[Caligil]] e lhe faz perguntas sobre um Half-Elf cuja descrição condiz com a do [[Half-Elf|Half-elf-de-Entreposto]] que desapareceu em Entreposto.
+Na estalagem do [[Unicornio Prateado]] Deeva é abordada por um elfo de [[Galireth]] que se apresenta como [[Caligil]] e lhe faz perguntas sobre um Half-Elf cuja descrição condiz com a do [[Half-Elf|Half-elf-de-Entreposto]] que desapareceu em Entreposto.
 
 Deeva aproveita para mostrar a Caligil o pregaminho que recuperaram dos Gnolls. Caligil parece ficar surpreso com o que vê e diz tratar-se de uma mensagem escrita em Infernal que diz:
 
@@ -44,3 +44,5 @@ Ainda na estalagem, o grupo conhece a cartógrafa [[Mila]], da [[Liga dos Intré
 Depois de jantar, enquanto Mask fica na estalagem, Deeva e Flying Dwarf vão visitar a taberna [[O Bem Disposto]] onde ainda conseguem encontrar [[Joro]] suficientemente sóbrio para lhes conta a lenda das [[Bruxas de Ponte de Rode]]. 
 
 Por seu lado, Hoth e Grem vão ao [[Templo de S. Maria|Templo de S. Maria em Ponte de Rode]] onde encontram a sacerdotiza [[Andriana]] que acaba por criticar Hoth por este se mostrar hesitante em ajudar a vila.
+
+## Avandra, 16
